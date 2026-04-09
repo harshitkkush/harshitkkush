@@ -4,7 +4,7 @@
 <h1 align="center">
   Hi 
   <img src="./common/wave.gif" style="height: 1em; width: 1em;" alt="wave">
-  , I'm Vishal Singh
+  , I'm Harshit Kushwaha
 </h1>
 
 <h3 align="center">Java Developer | A Passionate Programmer | Full Stack Developer </h3>
